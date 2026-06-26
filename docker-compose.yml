@@ -1,0 +1,12 @@
+version: '3'
+services:
+  dante:
+    image: 4haiko/dante-socks5-proxy
+    container_name: dante-proxy
+    ports:
+      - "1080:1080"
+    environment:
+      - PORT=1080
+      - USER=xiamo
+      - PASSWORD=axm17906193
+    restart: unless-stopped
